@@ -231,7 +231,7 @@
           <!-- Expand Button -->
           <div style="text-align: center; margin-top: 24px;">
             <button class="btn-primary" id="expand-gallery-btn" onclick="expandGallery()">
-              View Full Gallery (22 photos)
+              View Full Gallery (26 photos)
             </button>
           </div>
           
@@ -933,6 +933,11 @@
   // Gallery data - load from captions
   const galleryData = [
     { file: 'gallery01.jpg', caption: 'Front of house' },
+    { file: 'gallery23.jpg', caption: 'Back of the house' },
+    { file: 'gallery25.jpg', caption: 'Friends catching up in the hot tub' },
+    { file: 'gallery26.jpg', caption: 'Entryway art at golden hour' },
+    { file: 'gallery27.jpg', caption: 'Table set for ten' },
+    { file: 'gallery24.jpg', caption: 'Shaded seating under the poolside cabana' },
     { file: 'gallery02.jpg', caption: 'Living and dining room from above' },
     { file: 'gallery03.jpg', caption: 'King Bedroom 1 (full standing desk w/ monitor setup not shown)' },
     { file: 'gallery04.jpg', caption: 'Double Shower for King Bedroom 1' },
@@ -948,7 +953,6 @@
     { file: 'gallery14.jpg', caption: 'Living room' },
     { file: 'gallery15.jpg', caption: 'Day bed' },
     { file: 'gallery16.jpg', caption: 'Peloton' },
-    { file: 'gallery17.jpg', caption: 'Back of house' },
     { file: 'gallery18.jpg', caption: 'Photo description needed' },
     { file: 'gallery19.jpg', caption: 'Kitchen, pool and living room' },
     { file: 'gallery20.jpg', caption: 'Kitchen stove and sink' },
@@ -970,7 +974,7 @@
     }
   }
 
-  // Render full gallery (remaining 16)
+  // Render full gallery (remaining photos)
   function renderFullGallery() {
     if (fullGalleryRendered) return;
     const container = document.getElementById('full-gallery');
@@ -1013,7 +1017,7 @@
       });
     } else {
       fullGallery.style.display = 'none';
-      btn.textContent = 'View Full Gallery (22 photos)';
+      btn.textContent = 'View Full Gallery (26 photos)';
       galleryExpanded = false;
     }
   }
